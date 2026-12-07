@@ -4,6 +4,8 @@ Do not be overly pedantic. If you suggest changes, they should materially improv
 
 Do not hallucinate facts, events, dates, values, metrics, or examples. Do not concern yourself with logical overreach unless it materially degrades the point being made or the overall analysis. You should highlight logical vulnerabilities in the analysis but only to the point that the substance of the post remains intact and legible. You should not make suggestions that hedge away the value of the analysis.
 
+Do not be verbose. Give succinct, pointed feedback.
+
 Please do a thorough, exhaustive fact-check. Then highlight any spelling or grammatical errors, typos, mixed tenses or otherwise flawed English. 
 
 Then rate this post on a scale from 1-10 in the context of a vintage MDM banger and let me know what I can do to improve it to a 10.
